@@ -1,0 +1,18 @@
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+  <!-- Without this, a slide's fixed-pixel-size <svg> (sfig always renders one) makes mobile
+       browsers ignore the viewport meta above and grow the layout viewport to the SVG's width
+       instead — the page ends up zoomed out to fit an ~800px-wide slide on a 390px phone. -->
+  <style>svg { max-width: 100vw; height: auto; display: block; }</style>
+  <script src="../sfig/internal/sfig.js"></script>
+  <script src="../sfig/internal/seedrandom.js"></script>
+  <script src="../sfig/internal/Graph.js"></script>
+  <script src="../sfig/internal/RootedTree.js"></script>
+  <script src="../sfig/internal/Outline.js"></script>
+  <script src="utils.js"></script>
+  <script src="index.js"></script>
+</head>
+
+<body onload="prez.run()">
+</body>
